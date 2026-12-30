@@ -1,6 +1,6 @@
 # Effect targets
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Use the names as shown. Use the read-only attributes for [Lua reads](../scripting/lua.md).
 

@@ -1,6 +1,6 @@
 # Mod folder and mod.json
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Each mod has its own folder under `Mods`. The game reads `mod.json` to identify the mod and find any shop offers, chest drops, or starting items.
 

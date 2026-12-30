@@ -1,6 +1,6 @@
 # Decorations
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Add craftable decorations that players place from their bags. Copy the game's `Mods/_Examples/bedside_table` to start with a static model, a construction item, a blueprint, and a carpentry recipe.
 

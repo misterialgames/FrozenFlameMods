@@ -1,6 +1,6 @@
 # Shops
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Add `shopOffers` to `mod.json` to sell an item. See [merchant IDs](../names/merchants.md) for shops or [chest IDs](../names/chests.md) for loot.
 

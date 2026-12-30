@@ -1,6 +1,6 @@
 # 3D models
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Add a model to a new weapon, tool, or piece of armour. For a personal replacement of stock equipment, use [Equipment skins](skins.md).
 

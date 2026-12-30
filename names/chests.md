@@ -1,6 +1,6 @@
 # Chest IDs
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Use a chest ID to add a drop alongside the stock loot. A single ID can cover many chests of the same kind, so every chest that uses that ID can roll the added loot.
 

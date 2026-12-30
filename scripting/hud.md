@@ -1,6 +1,6 @@
 # HUD mods
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Add a personal panel or change the look and position of stock HUD elements. HUD mods are personal. Put gameplay rows and item distribution in a separate mod so that the gameplay mod can match the host's. Players can enable both.
 

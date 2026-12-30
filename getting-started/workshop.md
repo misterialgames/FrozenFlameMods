@@ -1,6 +1,6 @@
 # Sharing on Steam Workshop
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Share a mod from Windows with the Workshop uploader. In the game folder, `WorkshopUploader` sits next to `Mods`. Keep `WorkshopUploader.exe`, `steam_api64.dll`, `steam_appid.txt`, and `policy.json` together in that folder.
 

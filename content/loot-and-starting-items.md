@@ -1,6 +1,6 @@
 # Loot and starting items
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Add `loot` to `mod.json` to put an item in a chest. Add `startingItems` to give the world owner an item when they create a character.
 

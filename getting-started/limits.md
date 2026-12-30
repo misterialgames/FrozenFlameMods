@@ -1,6 +1,6 @@
 # Limits
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Check these limits before sharing a mod. For example, an item icon must fit both the pixel and file-size limits.
 

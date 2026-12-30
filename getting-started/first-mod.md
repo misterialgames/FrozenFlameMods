@@ -1,6 +1,6 @@
 # Your first mod in six steps
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Make a copy of Field Tonic and change the recipe from four apples to three.
 

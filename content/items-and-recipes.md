@@ -1,6 +1,6 @@
 # Items and recipes
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Add craftable items or edit stock consumables with JSON data rows.
 

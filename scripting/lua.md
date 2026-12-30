@@ -1,6 +1,6 @@
 # Lua scripts
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Use Lua when a temporary consumable needs to choose an effect based on the drinker's stats. Use a [data effect](effects.md) for fixed changes. For scripts that draw or change the interface, see [HUD mods](hud.md).
 

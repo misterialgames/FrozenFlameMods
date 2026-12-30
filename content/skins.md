@@ -1,6 +1,6 @@
 # Equipment skins
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Recolour an existing weapon, tool, or piece of armour, or give it a new model. These changes are personal. Damage, defence, and reach stay the same. Other players can join without the skin.
 

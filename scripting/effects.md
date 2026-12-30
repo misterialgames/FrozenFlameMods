@@ -1,6 +1,6 @@
 # Data effects
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Use a data effect when a consumable always applies the same changes. Use [Lua](lua.md) when the effect depends on the drinker's current stats.
 

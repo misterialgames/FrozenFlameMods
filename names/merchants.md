@@ -1,6 +1,6 @@
 # Merchant IDs
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Use a merchant ID to choose where a mod adds a shop offer. Stock offers stay available.
 

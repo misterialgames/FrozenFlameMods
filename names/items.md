@@ -1,6 +1,6 @@
 # Stock item IDs
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Look up the English name for a stock item ID. Use these IDs in mods and with the `Admin_AddItem` server command.
 

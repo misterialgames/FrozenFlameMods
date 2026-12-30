@@ -1,6 +1,6 @@
 # Table, template, and skin names
 
-[Back to the guide index](../../README.md)
+[Back to the guide index](../README.md)
 
 Look up names for data rows and skins. See [merchant IDs](merchants.md) for shop offers and [chest IDs](chests.md) for loot.
 

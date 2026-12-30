@@ -4,7 +4,7 @@ A challenging exploration and survival adventure, set in the dying world of Drag
 
 These guides and name lists are for players who install mods and people who make them. Mods require version 0.83 or later.
 
-[Frozen Flame on Steam](https://store.steampowered.com/app/715400/) | [Steam Workshop](https://steamcommunity.com/app/715400/workshop/) | [Dedicated server repository](https://github.com/misterialgames/FrozenFlameServer)
+[Frozen Flame on Steam](https://store.steampowered.com/app/715400/) | [Steam Workshop](https://steamcommunity.com/app/715400/workshop/)
 
 ## Play with mods
 
@@ -45,6 +45,8 @@ If the gameplay mods recorded in a saved world differ from the active list, the 
 
 ### Dedicated servers
 
+See the [dedicated server repository](https://github.com/misterialgames/FrozenFlameServer) for server setup.
+
 Start the server once if `GameUserSettings.ini` does not exist yet. Stop the server before editing it.
 
 The default settings file is under the server install:
@@ -61,20 +63,20 @@ Enabled=my_tonic
 
 ### Troubleshooting
 
-- **The mod is missing from the list.** Check the [folder layout](docs/getting-started/mod-folder.md). Select **Refresh**.
-- **A mod will not load.** Select its row in **Mods** to read the error. Check [IDs and file rules](docs/getting-started/limits.md#ids-and-file-rules). Restart the game after fixing a startup error or editing a mod.
+- **The mod is missing from the list.** Check the [folder layout](getting-started/mod-folder.md). Select **Refresh**.
+- **A mod will not load.** Select its row in **Mods** to read the error. Check [IDs and file rules](getting-started/limits.md#ids-and-file-rules). Restart the game after fixing a startup error or editing a mod.
 - **Waiting** or **Downloading.** Give Steam time to finish the download.
 - **Restart.** Restart the game to load the mod.
-- **Warning.** The mod loads with the template appearance for a model that could not be displayed. Select the row for details, then check the [model format](docs/content/models.md) and [limits](docs/getting-started/limits.md).
+- **Warning.** The mod loads with the template appearance for a model that could not be displayed. Select the row for details, then check the [model format](content/models.md) and [limits](getting-started/limits.md).
 - **An edit has no effect.** Check the [load order](#enable-order-and-restart).
 - **A guest cannot join.** Check the [host's gameplay mods](#co-op). If a saved world reports missing mods, see [updating and removing mods](#update-and-remove-mods).
 
 ## Make mods
 
-1. [Make your first mod](docs/getting-started/first-mod.md). Change the recipe in a shipped example.
-2. [Set up a mod folder](docs/getting-started/mod-folder.md) and check the [limits](docs/getting-started/limits.md).
-3. Add [items and recipes](docs/content/items-and-recipes.md), [equipment skins](docs/content/skins.md), [3D models](docs/content/models.md), or [decorations](docs/content/decorations.md).
-4. Add [shop offers](docs/content/shops.md) or set up [loot and starting items](docs/content/loot-and-starting-items.md).
-5. Add temporary effects with [data](docs/scripting/effects.md) or [Lua](docs/scripting/lua.md), or build a [personal HUD mod](docs/scripting/hud.md).
-6. Look up [item IDs](docs/names/items.md), [tables and templates](docs/names/tables.md), [merchants](docs/names/merchants.md), [chests](docs/names/chests.md), or [effect targets](docs/names/effect-targets.md).
-7. [Test and publish on Steam Workshop](docs/getting-started/workshop.md).
+1. [Make your first mod](getting-started/first-mod.md). Change the recipe in a shipped example.
+2. [Set up a mod folder](getting-started/mod-folder.md) and check the [limits](getting-started/limits.md).
+3. Add [items and recipes](content/items-and-recipes.md), [equipment skins](content/skins.md), [3D models](content/models.md), or [decorations](content/decorations.md).
+4. Add [shop offers](content/shops.md) or set up [loot and starting items](content/loot-and-starting-items.md).
+5. Add temporary effects with [data](scripting/effects.md) or [Lua](scripting/lua.md), or build a [personal HUD mod](scripting/hud.md).
+6. Look up [item IDs](names/items.md), [tables and templates](names/tables.md), [merchants](names/merchants.md), [chests](names/chests.md), or [effect targets](names/effect-targets.md).
+7. [Test and publish on Steam Workshop](getting-started/workshop.md).
