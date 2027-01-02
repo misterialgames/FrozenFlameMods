@@ -6,7 +6,7 @@ Add craftable items or edit stock consumables with JSON data rows.
 
 ## Examples
 
-This is Field Tonic's item row. Its recipe uses four apples, a full waterskin, and a Noble Mushroom.
+This is the item row from Field Tonic (Example). Its recipe uses two apples and one Noble Mushroom. See [Lua scripts](../scripting/lua.md#example) for the speed effect.
 
 ```json
 {
@@ -14,7 +14,8 @@ This is Field Tonic's item row. Its recipe uses four apples, a full waterskin, a
   "rows": [
     {
       "id": "field_tonic__tonic",
-      "template": "restorative",
+      "template": "temporary",
+      "script": "tonic",
       "fields": {
         "Name": "tonic_name",
         "Description": "tonic_description",
@@ -22,11 +23,7 @@ This is Field Tonic's item row. Its recipe uses four apples, a full waterskin, a
         "CraftRecipe": [
           {
             "id": "Ingredient_T0_Apple",
-            "count": 4
-          },
-          {
-            "id": "Ingredient_T1_Liquid_WaterskinFull",
-            "count": 1
+            "count": 2
           },
           {
             "id": "Ingredient_T0_Mushroom_01",
@@ -39,7 +36,7 @@ This is Field Tonic's item row. Its recipe uses four apples, a full waterskin, a
 }
 ```
 
-Add a row in `hand_crafting` to offer the item in hand crafting. This is Field Tonic's `data/recipe.json`.
+Add a row in `hand_crafting` to offer the item in hand crafting. This is `data/recipe.json` from Field Tonic (Example).
 
 ```json
 {

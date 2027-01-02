@@ -6,7 +6,7 @@ Add craftable decorations that players place from their bags. Copy the game's `M
 
 ## Example
 
-With Bedside Table enabled, the world owner's new character gets its blueprint. Use the blueprint to learn the recipe, craft the table at a carpentry station, then place it on a floor.
+With Bedside Table (Example) enabled, your character gets the blueprint on its first load in solo play or as the co-op host. Use the blueprint to learn the recipe, craft the table at a carpentry station, then place it on a floor.
 
 The four files below go in `data`. The first three use stock items as templates.
 

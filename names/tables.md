@@ -12,13 +12,14 @@ Use `consumables` as the table and `restorative` as the template for a healing p
 
 | ID | Fields | Templates |
 | --- | --- | --- |
-| `armor` | CraftRecipe, Defence, Description, Durability, Icon, Name, Weight | Stock armour IDs under [Skin slots](#skin-slots) |
+| `armor` | CraftRecipe, Defence, Description, Durability, Icon, Name, Weight | Stock armour IDs under [Skin slots](#skin-slots). Helmets based on `ClothHelmet_A` appear in the Basic crafting group. Helmets based on `LeatherHelmet_A` appear in Mastery. |
 | `carpentry` | Item | none |
 | `consumables` | CraftRecipe, Description, Icon, Name | restorative, temporary (effect or script) |
 | `decoration_blueprints` | LinkedRecipe | `Blueprint_DecorItem_ClayPot` |
 | `decoration_items` | Construction, CraftRecipe, Description, Icon, Name | `DecorItem_ClayPot` |
 | `decorations` | Durability, bCanBeBaseForOtherConstructions, bCanBePlacedOnOtherConstructions, bContinuousPlacement, bInteriorOnly, bRequiresAllowSentinel, bRequiresFoundation | `Structure_Claypot` (model) |
 | `hand_crafting` | Item | none |
+| `player_effects` | `id`, `effect` | none |
 | `weapons` | CraftRecipe, DamageMax, DamageMin, Description, Durability, Icon, Name, Weight | Stock weapon and tool IDs under [Skin slots](#skin-slots) |
 
 Use `equipment_skins` for [personal skins](../content/skins.md). Of the item tables above, `consumables` also accepts edits to stock rows. See [Items and recipes](../content/items-and-recipes.md) for stock edits.

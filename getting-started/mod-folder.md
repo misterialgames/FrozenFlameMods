@@ -8,7 +8,7 @@ A mod can use just `mod.json` if it contains at least one valid shop offer, ches
 
 ## Example
 
-The shipped Field Tonic mod uses the first five files below. The last four paths show where other files go when a mod needs them.
+The shipped Field Tonic (Example) uses the first six files below. The last three paths show where other files go when a mod needs them.
 
 For an example with a model and blueprint, see [Bedside Table](../content/decorations.md).
 
@@ -19,25 +19,25 @@ Mods/field_tonic/
   data/recipe.json          Crafting rows
   images/tonic.png          Item icon
   text/en.json              English text
-  scripts/potion.lua        Optional Lua script
+  scripts/tonic.lua         Lua script for the tonic
   models/item.glb           Optional model
-  thumbnail.png             Optional Workshop preview
+  thumbnail.png             The Mods menu and Steam Workshop show this optional picture.
   workshop.json             Created by the Workshop uploader
 ```
 
-This is Field Tonic's manifest. For the extra manifest fields used by personal HUD mods, see [HUD files and settings](../scripting/hud.md#files-and-settings).
+This is Field Tonic's manifest. For Lua interface mods, see [HUD files and settings](../scripting/hud.md#files-and-settings) and [main menu scripts and images](../scripting/menu.md#scripts-and-images).
 
 ```json
 {
   "id": "field_tonic",
-  "name": "Field Tonic",
+  "name": "Field Tonic (Example)",
   "author": "Misterial Games",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "gameVersion": "0.83",
-  "description": "Craft a healing tonic from four apples, a full waterskin and a mushroom. Find it in common chests or buy it from Woodhead.",
+  "description": "Craft a tonic that makes you run 40% faster for a minute, or two minutes below half health. Find it in common chests or buy it from Bonehead.",
   "shopOffers": [
     {
-      "shop": "woodhead",
+      "shop": "bonehead",
       "item": "field_tonic__tonic",
       "count": 1,
       "flame": 20
@@ -78,7 +78,9 @@ This is Field Tonic's manifest. For the extra manifest fields used by personal H
 | `tags` | Optional. A list of strings that describe the mod for players. |
 | `shopOffers` | Optional. A list of [shop offers](../content/shops.md). |
 | `loot` | Optional. A list of [chest drops](../content/loot-and-starting-items.md#fields). |
-| `startingItems` | Optional. A list of [items for the world owner's new character](../content/loot-and-starting-items.md#fields). |
+| `startingItems` | Optional. A list of [items granted once per eligible character](../content/loot-and-starting-items.md#fields). |
+| `menuAddon` | Optional. A [main menu script](../scripting/menu.md) in `scripts`. Use its filename without the extension and set `apiVersion` to `1`. It runs separately from `addon`. |
+| `menuImages` | Optional. PNG filenames in `images` for the main menu script. Requires `menuAddon`. |
 
 ## Tags
 

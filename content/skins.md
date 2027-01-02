@@ -6,15 +6,15 @@ Recolour an existing weapon, tool, or piece of armour, or give it a new model. T
 
 ## Example
 
-Trail Gear recolours the Leather Gloves and gives the Stone Sword a new texture and model in the same row. See `Mods/_Examples/trail_gear/data/equipment_skins.json`.
+Trail Gear (Example) recolours the Ragged Pants and gives the Stone Sword a new texture and model in the same row. See `Mods/_Examples/trail_gear/data/equipment_skins.json`.
 
 ```json
 {
   "table": "equipment_skins",
   "rows": [
     {
-      "id": "LeatherGloves_A",
-      "texture": "trail_gloves.png"
+      "id": "ClothPants_A",
+      "texture": "trail_pants.png"
     },
     {
       "id": "WoodenSword_W",

@@ -6,7 +6,7 @@ Add a model to a new weapon, tool, or piece of armour. For a personal replacemen
 
 ## Examples
 
-Worn Sword adds a new weapon with a model, recipe, and chest drop. This is `Mods/_Examples/worn_sword/data/sword.json`.
+Worn Sword (Example) adds a new weapon with a model, recipe, and chest drop. This is `Mods/_Examples/worn_sword/data/sword.json`.
 
 ```json
 {
@@ -43,7 +43,7 @@ Worn Sword adds a new weapon with a model, recipe, and chest drop. This is `Mods
 }
 ```
 
-Broken Helmet uses the same pattern for armour. Its model hides hair and beard on the broad body and hair on the slim body. See `Mods/_Examples/broken_helmet/data/helmet.json`.
+Broken Helmet (Example) uses the same pattern for armour. Craft it by hand from 3 Stone and 4 Fiber. Its model hides hair and beard on the broad body and hair on the slim body. See `Mods/_Examples/broken_helmet/data/helmet.json`.
 
 ```json
 {
@@ -68,16 +68,12 @@ Broken Helmet uses the same pattern for armour. Its model hides hair and beard o
         "Icon": "helmet.png",
         "CraftRecipe": [
           {
-            "id": "Leather_M",
+            "id": "Stone_M",
             "count": 3
           },
           {
-            "id": "Fabric_M",
-            "count": 3
-          },
-          {
-            "id": "Bones_M",
-            "count": 2
+            "id": "Fiber_M",
+            "count": 4
           }
         ],
         "Defence": 3,
@@ -101,7 +97,7 @@ For a new helmet based on `LeatherHelmet_A`, use `model.BodyPartsToHide` for the
 
 Use metres. In the exported file, +Y points up, +Z points forward, and X runs across the body. Bake object transforms into the mesh before export.
 
-- Armour. Fit it to `human_skeleton_template.glb` from Broken Helmet in its rest pose. Bind a rigid helmet to the `head` joint with full weight. Keep the skeleton and inverse binds as supplied.
+- Armour. Fit it to `human_skeleton_template.glb` from Broken Helmet (Example) in its rest pose. Bind a rigid helmet to the `head` joint with full weight. Keep the skeleton and inverse binds as supplied.
 - Sword. Put the origin in the grip. Point the blade up along +Y and the guard across Z. Test it sheathed and in armed idle.
 - Torch. Put the head about 63.5 cm above the grip, where the flame stays.
 

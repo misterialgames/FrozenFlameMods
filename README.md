@@ -26,7 +26,7 @@ For Workshop updates, let Steam finish downloading. For a mod installed from a f
 
 Back up your worlds and characters before changing mods. Keep a separate copy of your mods before uninstalling or verifying the game in Steam.
 
-- **Disable** turns off one mod. **Defaults** turns off all mods after you confirm. Both keep the files.
+- **Disable** turns off one mod. **Reset All** turns off all mods after you confirm. Both keep the files.
 - **Uninstall** asks you to confirm before unsubscribing from a Workshop mod. Steam removes the files after you quit.
 
 Items from a missing mod are kept in the save and can return when its item data is restored.
@@ -64,7 +64,7 @@ Enabled=my_tonic
 ### Troubleshooting
 
 - **The mod is missing from the list.** Check the [folder layout](getting-started/mod-folder.md). Select **Refresh**.
-- **A mod will not load.** Select its row in **Mods** to read the error. Check [IDs and file rules](getting-started/limits.md#ids-and-file-rules). Restart the game after fixing a startup error or editing a mod.
+- **A mod will not load.** Select it in **Mods** to see which file to fix. Read the details in `Mods/Mods.log`. A fresh log starts with the first mod error or Lua `print` output of each run. On a dedicated server, check `Mods/Mods.log` in the server's `Mods` folder. Restart after fixing the file.
 - **Waiting** or **Downloading.** Give Steam time to finish the download.
 - **Restart.** Restart the game to load the mod.
 - **Warning.** The mod loads with the template appearance for a model that could not be displayed. Select the row for details, then check the [model format](content/models.md) and [limits](getting-started/limits.md).
@@ -77,6 +77,6 @@ Enabled=my_tonic
 2. [Set up a mod folder](getting-started/mod-folder.md) and check the [limits](getting-started/limits.md).
 3. Add [items and recipes](content/items-and-recipes.md), [equipment skins](content/skins.md), [3D models](content/models.md), or [decorations](content/decorations.md).
 4. Add [shop offers](content/shops.md) or set up [loot and starting items](content/loot-and-starting-items.md).
-5. Add temporary effects with [data](scripting/effects.md) or [Lua](scripting/lua.md), or build a [personal HUD mod](scripting/hud.md).
+5. Add [timed or always-on effects](scripting/effects.md), write a [Lua consumable effect](scripting/lua.md), or customise the [HUD](scripting/hud.md) or [main menu](scripting/menu.md) with [widgets, pictures, and input](scripting/widgets.md).
 6. Look up [item IDs](names/items.md), [tables and templates](names/tables.md), [merchants](names/merchants.md), [chests](names/chests.md), or [effect targets](names/effect-targets.md).
 7. [Test and publish on Steam Workshop](getting-started/workshop.md).

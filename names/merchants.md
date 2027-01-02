@@ -6,7 +6,7 @@ Use a merchant ID to choose where a mod adds a shop offer. Stock offers stay ava
 
 ## Example
 
-Use `woodhead` to add an offer to Woodhead's first shop in Dragon Grove.
+Use `bonehead` to add an offer to Bonehead's shop in the Cradle of Keepers.
 
 ## Merchants
 

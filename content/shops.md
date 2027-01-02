@@ -6,12 +6,12 @@ Add `shopOffers` to `mod.json` to sell an item. See [merchant IDs](../names/merc
 
 ## Example
 
-This offer sells a Field Tonic for 20 Flame.
+Bonehead sells Field Tonic for 20 Flame in this example.
 
 ```json
 {
   "shopOffers": [
-    {"shop": "woodhead", "item": "field_tonic__tonic", "count": 1, "flame": 20}
+    {"shop": "bonehead", "item": "field_tonic__tonic", "count": 1, "flame": 20}
   ]
 }
 ```

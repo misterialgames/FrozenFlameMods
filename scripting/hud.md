@@ -2,7 +2,7 @@
 
 [Back to the guide index](../README.md)
 
-Add a personal panel or change the look and position of stock HUD elements. HUD mods are personal. Put gameplay rows and item distribution in a separate mod so that the gameplay mod can match the host's. Players can enable both.
+Add a personal panel or change the look and position of stock HUD elements. HUD mods are personal. Put gameplay rows and item distribution in a separate mod so that the gameplay mod can match the host's. Players can enable both. See [Widgets, pictures, and input](widgets.md) for a picture panel and an interactive HUD window. To change the main menu, see [Main menu mods](menu.md).
 
 ## Make a small damage panel
 
@@ -44,17 +44,17 @@ In **Mods**, select **Refresh**, select **Enable** on your mod, and restart. Ent
 
 ## Shipped examples
 
-- **DPS Meter** (`Mods/_Examples/dps_meter`). Copy it into `Mods`, give the copy a new `id` and `name`, and change the title in `scripts/main.lua`. The meter keeps the last fight's results on screen. The next hit after at least five seconds without dealing damage starts a new fight. Fight time runs from the first hit to the last. DPS divides total damage by at least one second.
-- **Health Bar Style** (`Mods/_Examples/health_bar_style`). It replaces the health bar, moves the compass down, raises the item hotbar, and shrinks both moved elements.
+- **DPS Meter (Example)** (`Mods/_Examples/dps_meter`). It shows damage per second, total damage, best hit, and fight time in one strip below chat. The meter keeps the last fight's results on screen. The next hit after at least five seconds without dealing damage starts a new fight. Fight time runs from the first hit to the last. DPS divides total damage by at least one second.
+- **Health Bar Style (Example)** (`Mods/_Examples/health_bar_style`). It replaces the health bar, moves the compass down, raises the item hotbar, and shrinks both moved elements.
 
 ## Files and settings
 
 | Key in `mod.json` | What it does |
 | --- | --- |
 | `apiVersion` | Use `1`. API version 1 can gain properties and event fields. Ignore fields your script does not recognize. |
-| `addon` | Use the Lua filename without its extension. `"addon": "main"` runs `scripts/main.lua`. |
+| `addon` | Use a simple lowercase script name without a path or extension. `"addon": "main"` runs `scripts/main.lua`. |
 | `addonImages` | Lists PNG filenames from `images`, such as `["health_back.png"]`. |
-| `settings` | Holds numbers, text, or true and false values for a personal HUD mod. Use hex strings for colours. |
+| `settings` | Holds numbers, text, or true and false values for a personal HUD mod. Setting names and text values are measured in UTF-8 bytes. Use hex strings for colours. |
 
 Players can edit the settings in `mod.json` and restart the game. A Workshop update overwrites the file. Ship useful defaults and keep a copy of any custom settings.
 
@@ -123,7 +123,7 @@ row:text("value", {text = "0", fill = 1, minSize = {20, 0}, maxSize = {120, 20}}
 ui:frame("corner", {anchor = "top_right", offset = {-24, -20}, size = {136, 87}})
 ```
 
-The top-right offset moves the frame left and down into the screen. A frame with no anchor or offset uses the default spot at the bottom left. One panel the size of DPS Meter fits there. Extra panels overlap and the game logs the reason once. Give them an anchor or offset to move them.
+The top-right offset moves the frame left and down into the screen. A frame with no anchor or offset uses the default spot at the bottom left. Multiple panels can overlap there. The game logs the reason once. Give them an anchor or offset to move them.
 
 ### Snap to an element
 
@@ -206,31 +206,37 @@ Timers run even when there are no hits. Timer times and hit times use the same l
 
 ## Lua and limits
 
-| Library | Available functions and values |
-| --- | --- |
-| Base | `assert`, `error`, `ipairs`, `pairs`, `tonumber`, `tostring`, `type` |
-| `string` | `byte`, `char`, `format`, `len`, `lower`, `reverse`, `sub`, `upper` |
-| `table` | `concat`, `insert`, `pack`, `remove`, `sort`, `unpack` |
-| `math` | `abs`, `ceil`, `floor`, `max`, `min`, `sqrt`, and `pi` |
-
-HUD scripts have no file, network, or system access.
+See the [available Lua functions](lua.md#available-lua-functions) and [HUD Lua limits](../getting-started/limits.md#hud-lua) for the latest 0.83 build.
 
 | Limit | Value |
 | --- | --- |
-| Nodes per mod | 128 |
 | Event and timer subscriptions per mod | 32 combined |
 | Shortest timer interval | 0.1 seconds |
-| Callback budget | 20,000 instructions and 2 milliseconds |
-| Setup budget | 20,000 instructions and a 50 millisecond safety limit |
 | Settings per mod | 32 |
-| Script size | 32 KiB (32,768 bytes) |
 | Repeated errors | The script stops after 3 errors within 30 seconds. |
+
+### Load Lua modules with require
+
+HUD mods using `apiVersion: 1` can use `require` in the latest 0.83 build. Save modules under the mod's own `scripts` folder. Use plain UTF-8 `.lua` files without a byte order mark. The game ignores non-Lua files in `scripts`. Do not use symbolic links or junctions. Module filenames before `.lua` and subfolder names can use ASCII letters, digits, and underscores. Match case exactly. Give modules distinct names even when compared without case.
+
+Call `require` at the top of the entry script. Callbacks can reuse cached modules. The game refuses to load a module for the first time during a callback to protect the callback budget.
+
+```lua
+local stats = require("stats")       -- scripts/stats.lua
+local ui_stats = require("ui.stats") -- scripts/ui/stats.lua
+```
+
+Use dots for subfolders. Leave out the extension and slashes. A HUD mod can load only its own modules. The entry script cannot be required, and modules cannot load each other in a cycle.
+
+The game compiles every Lua file when it imports the mod, including unused modules. The first `require` runs the module once and caches its return value for the HUD session. If the module returns `nil`, it caches `true`. A new HUD session starts with an empty cache.
+
+For a large HUD mod, split the code into modules and return a table from each module.
 
 ## Finding errors
 
 If a callback fails, the game discards its display changes and logs the script location. Repeated errors or three slow callbacks in a row can stop the script. A startup error stops it immediately and removes its changes.
 
-Select the mod in **Mods** to see if its script stopped. The game log has the full error and line number. Restart after fixing the script. To restore the normal HUD, disable the mod and restart.
+Select the mod in **Mods** to see whether its script stopped. The error and line number are in `Mods/Mods.log`. The first mod error or [`print` output](lua.md#debug-with-print) of each run starts a fresh log. Restart after fixing the script. To restore the normal HUD, disable the mod and restart.
 
 ## Next
 
